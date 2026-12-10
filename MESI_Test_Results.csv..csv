@@ -1,0 +1,6 @@
+Step,Processor,Operation,Previous States,New States,Coherence Event
+1,CPU 1,Read,I / I / I,E / I / I,BusRd
+2,CPU 2,Read,E / I / I,S / S / I,BusRd
+3,CPU 1,Write,S / S / I,M / I / I,BusUpgr
+4,CPU 3,Read,M / I / I,S / I / S,BusRd + Write Back
+5,CPU 2,Write,S / I / S,I / M / I,BusRdX
